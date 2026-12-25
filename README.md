@@ -11,3 +11,4 @@ I work across B2B go-to-market systems, CRM operations, and AI-assisted sales wo
 
 ### Connect
 - **LinkedIn:** [linkedin.com/in/utkuvurucu](https://www.linkedin.com/in/utkuvurucu/)
+- **Email:** utkuvurucuu@gmail.com
