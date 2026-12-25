@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Utku Vurucu
 
-<!--
-**utkuvurucu/utkuvurucu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**GTM & Revenue Operations | Outbound Systems | AI Workflow Automation**
 
-Here are some ideas to get you started:
+I work across B2B go-to-market systems, CRM operations, and AI-assisted sales workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus Areas
+- **Revenue & CRM Operations:** Pipeline architecture, data hygiene, and HubSpot administration at scale.
+- **Outbound GTM Systems:** Multi-channel prospecting workflows, enrichment pipelines, and conversion analytics.
+- **AI Workflow Automation:** Prototyping lightweight internal sales tools and enablement workflows.
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/utkuvurucu](https://www.linkedin.com/in/utkuvurucu/)
